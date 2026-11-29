@@ -1,6 +1,6 @@
-# AVD Live Dashboard 2611.28.01
+# AVD Live Dashboard 2611.29.01
 
-**Release Date** 28 November 2026
+**Release Date** 29 November 2026
 
 ---
 
@@ -85,11 +85,11 @@ Digitally signed using DigiCert.
 
 **Checksums**
 
-SHA256 - E77618F073056E5CDDCE35AA73FC9693016352521B13B6111F519B5F87188994
+SHA256 - 4D72BAD01608C8069E9814234FCE4452A32748C78EE0E34124E0797302FD0F8F
 
 **VirusTotal Result**
 
-https://www.virustotal.com/gui/file/e77618f073056e5cddce35aa73fc9693016352521b13b6111f519b5f87188994/detection
+https://www.virustotal.com/gui/file/4d72bad01608c8069e9814234fce4452a32748c78ee0e34124e0797302fd0f8f/detection
 
 0 malicious / 0 suspicious of 67 engines
 
