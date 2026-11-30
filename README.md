@@ -1,6 +1,6 @@
-# AVD Live Dashboard 2611.29.01
+# AVD Live Dashboard 2611.30.01
 
-**Release Date** 29 November 2026
+**Release Date** 30 November 2026
 
 ---
 
@@ -75,7 +75,7 @@ A minimal config file:
 
 **Executable**
 
-AVD-Dashboard.exe (60.6 MB, standalone - nothing to install)
+AVD-Dashboard.exe (60.7 MB, standalone - nothing to install)
 
 Download: https://github.com/virtualwebber/AVD-Dashboard-v2/releases/latest
 
@@ -85,12 +85,12 @@ Digitally signed using DigiCert.
 
 **Checksums**
 
-SHA256 - 4D72BAD01608C8069E9814234FCE4452A32748C78EE0E34124E0797302FD0F8F
+SHA256 - 76C05D80F880DEF665381885D3E16892533EE5F9311DF327D200BCFE082111F9
 
 **VirusTotal Result**
 
-https://www.virustotal.com/gui/file/4d72bad01608c8069e9814234fce4452a32748c78ee0e34124e0797302fd0f8f/detection
+https://www.virustotal.com/gui/file/76c05d80f880def665381885d3e16892533ee5f9311df327d200bcfe082111f9/detection
 
-0 malicious / 0 suspicious of 67 engines
+0 malicious / 0 suspicious of 66 engines
 
 To check a download: `Get-FileHash .\AVD-Dashboard.exe -Algorithm SHA256`

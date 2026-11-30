@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2611.29.01",
-    "fileVersion":  "2611.29.1.0",
-    "published":  "2026-11-29T09:42:24Z",
-    "notes":  "Features\n- Workspaces / Azure Files: right-click Private Endpoints\n- Tools: Create Resource Groups",
+    "version":  "2611.30.01",
+    "fileVersion":  "2611.30.1.0",
+    "published":  "2026-11-30T08:29:11Z",
+    "notes":  "",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2611.29.01/AVD-Dashboard.exe",
-                "sha256":  "4D72BAD01608C8069E9814234FCE4452A32748C78EE0E34124E0797302FD0F8F",
-                "size":  63576432
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2611.30.01/AVD-Dashboard.exe",
+                "sha256":  "76C05D80F880DEF665381885D3E16892533EE5F9311DF327D200BCFE082111F9",
+                "size":  63614296
             }
 }
