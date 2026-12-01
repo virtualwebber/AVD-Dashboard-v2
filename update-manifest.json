@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2611.30.03",
-    "fileVersion":  "2611.30.3.0",
-    "published":  "2026-11-30T11:03:14Z",
-    "notes":  "",
+    "version":  "2612.01.01",
+    "fileVersion":  "2612.1.1.0",
+    "published":  "2026-12-01T07:06:39Z",
+    "notes":  "Fixes\n- Private Endpoints: the workspace\u0027s global endpoint (privatelink-global zone) no longer shows \"Not in a zone\"",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2611.30.03/AVD-Dashboard.exe",
-                "sha256":  "CE8AEAC82FA6E26E523FD83835D04CFEA3207CA1BF168500FC758E341F1842A8",
-                "size":  63622672
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.01.01/AVD-Dashboard.exe",
+                "sha256":  "9D3AD4CE79FA1037F88D60196F54EC8E56A960906ECFA4BE018A0515C271A414",
+                "size":  63622864
             }
 }
