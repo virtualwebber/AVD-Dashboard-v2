@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.03.01",
-    "fileVersion":  "2612.3.1.0",
-    "published":  "2026-12-03T09:11:05Z",
+    "version":  "2612.03.02",
+    "fileVersion":  "2612.3.2.0",
+    "published":  "2026-12-03T12:37:56Z",
     "notes":  "",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.03.01/AVD-Dashboard.exe",
-                "sha256":  "6574B3ED54EECADBA35B96BD27528B4EE59E3E55E7C004C1201CE189DE80F493",
-                "size":  63636200
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.03.02/AVD-Dashboard.exe",
+                "sha256":  "C21A83CD436973150A0425CADF2A0CE37CE09E6BD84C07741BBAE94616813CA2",
+                "size":  63639688
             }
 }
