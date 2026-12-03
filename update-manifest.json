@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.02.01",
-    "fileVersion":  "2612.2.1.0",
-    "published":  "2026-12-02T14:19:18Z",
-    "notes":  "Features\n- Per Host Pool: an RDP Shortpath column - what the host pool is set to (managed / public networks, STUN / TURN, Private Link UDP), the five settings in the tooltip\n\nFixes\n- Workspaces / Architecture: the private endpoint tooltip lists each endpoint with its real type (feed or global) and state",
+    "version":  "2612.03.01",
+    "fileVersion":  "2612.3.1.0",
+    "published":  "2026-12-03T09:11:05Z",
+    "notes":  "",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.02.01/AVD-Dashboard.exe",
-                "sha256":  "2B2B36B35AF373C1C107758627A586BB7D9B73EA3977BF62100F32910C827CCB",
-                "size":  63635424
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.03.01/AVD-Dashboard.exe",
+                "sha256":  "6574B3ED54EECADBA35B96BD27528B4EE59E3E55E7C004C1201CE189DE80F493",
+                "size":  63636200
             }
 }
