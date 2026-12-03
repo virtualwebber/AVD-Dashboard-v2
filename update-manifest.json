@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.03.02",
-    "fileVersion":  "2612.3.2.0",
-    "published":  "2026-12-03T12:37:56Z",
-    "notes":  "",
+    "version":  "2612.03.03",
+    "fileVersion":  "2612.3.3.0",
+    "published":  "2026-12-03T12:42:45Z",
+    "notes":  "Fixes\n- Start-up: Retry after the PIM prompt reopens with the same config instead of asking which config again",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.03.02/AVD-Dashboard.exe",
-                "sha256":  "C21A83CD436973150A0425CADF2A0CE37CE09E6BD84C07741BBAE94616813CA2",
-                "size":  63639688
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.03.03/AVD-Dashboard.exe",
+                "sha256":  "24C684EB3B5582FD5D0F6B7C911591033E8E8F547826CF77D37DC15D6F2ED3B9",
+                "size":  63639544
             }
 }
