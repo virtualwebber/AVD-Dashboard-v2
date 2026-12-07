@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.04.01",
-    "fileVersion":  "2612.4.1.0",
-    "published":  "2026-12-04T10:44:49Z",
-    "notes":  "Fixes\n- User Sessions: a tooltip on the Host Private Link header explains that False is only what Azure recorded and does not mean the host isn\u0027t private\n- User Sessions: Host Private Link no longer shows False for a signed-in user just because Azure leaves it empty on the Connected record (it is read from the connection\u0027s Started / Completed records too)\n- Edit host pool and Edit RDP Shortpath stay open after Save (the button then reads Close), and the dashboard stays in front\n- Settings: Friendly Name can be hidden / shown for the Per Host Pool columns (it was missing from the list)",
+    "version":  "2612.07.01",
+    "fileVersion":  "2612.7.1.0",
+    "published":  "2026-12-07T15:45:01Z",
+    "notes":  "Features\n- Sign in again button when start-up fails with the wrong account or tenant\n\nFixes\n- Profile Tools Containers: sorting by size now orders by value, not text",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.04.01/AVD-Dashboard.exe",
-                "sha256":  "EED26D7DB9015E7A7102B9BA90B7705D529BDED6145EC23B1FB2A910A4CA1F00",
-                "size":  63640840
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.07.01/AVD-Dashboard.exe",
+                "sha256":  "46D4754CFF70A2578BF7BDFBF54D30C7A1BF24B598C30BEB1A9C21610C150BB7",
+                "size":  63641768
             }
 }
