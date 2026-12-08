@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.07.01",
-    "fileVersion":  "2612.7.1.0",
-    "published":  "2026-12-07T15:45:01Z",
-    "notes":  "Features\n- Sign in again button when start-up fails with the wrong account or tenant\n\nFixes\n- Profile Tools Containers: sorting by size now orders by value, not text",
+    "version":  "2612.08.01",
+    "fileVersion":  "2612.8.1.0",
+    "published":  "2026-12-08T08:58:11Z",
+    "notes":  "Features\n- Profile Tools Profile Folder Sizes: In use and Format columns\n- Profile Tools: right-click a profile \u003e What\u0027s using space (biggest first, needs administrator)",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.07.01/AVD-Dashboard.exe",
-                "sha256":  "46D4754CFF70A2578BF7BDFBF54D30C7A1BF24B598C30BEB1A9C21610C150BB7",
-                "size":  63641768
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.08.01/AVD-Dashboard.exe",
+                "sha256":  "4ECA8276E9B8EAD97077ACFE6B5C2FFC7129B9B18C2CF314A2C17CCDF640FA80",
+                "size":  63643240
             }
 }
