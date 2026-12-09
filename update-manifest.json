@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.08.01",
-    "fileVersion":  "2612.8.1.0",
-    "published":  "2026-12-08T08:58:11Z",
-    "notes":  "Features\n- Profile Tools Profile Folder Sizes: In use and Format columns\n- Profile Tools: right-click a profile \u003e What\u0027s using space (biggest first, needs administrator)",
+    "version":  "2612.09.01",
+    "fileVersion":  "2612.9.1.0",
+    "published":  "2026-12-09T16:05:02Z",
+    "notes":  "Features\n- Settings: resource groups per subscription for Azure Files, Images, galleries and Infrastructure (as in the Config Editor)\n\nFixes\n- Azure Files, Images, Infrastructure and Galleries: a resource group missing from a subscription now says which subscription and where to set it",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.08.01/AVD-Dashboard.exe",
-                "sha256":  "4ECA8276E9B8EAD97077ACFE6B5C2FFC7129B9B18C2CF314A2C17CCDF640FA80",
-                "size":  63643240
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.09.01/AVD-Dashboard.exe",
+                "sha256":  "7C9F5B0BF868C2403E78A0CD0F618CE96E8AA7EC55FB90456DE81803FEC9909C",
+                "size":  63644968
             }
 }
