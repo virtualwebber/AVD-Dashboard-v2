@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.09.02",
-    "fileVersion":  "2612.9.2.0",
-    "published":  "2026-12-09T16:31:54Z",
-    "notes":  "Features\n- App Groups: Duplicate an application, in the same group or into another RemoteApp group",
+    "version":  "2612.09.03",
+    "fileVersion":  "2612.9.3.0",
+    "published":  "2026-12-09T16:46:31Z",
+    "notes":  "",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.09.02/AVD-Dashboard.exe",
-                "sha256":  "CBDAF682CF3700A712315E9E5A064961584B55E1C4B8E48310F079F735E2703C",
-                "size":  63647744
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.09.03/AVD-Dashboard.exe",
+                "sha256":  "D88856D42698100CE0A1DAAC876B56BE1E0435195A9A6DC6B16895CB62909A23",
+                "size":  63648504
             }
 }
