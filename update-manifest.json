@@ -1,13 +1,13 @@
 {
-    "app":  "AVD-Dashboard",
-    "version":  "2612.09.03",
-    "fileVersion":  "2612.9.3.0",
-    "published":  "2026-12-09T16:46:31Z",
-    "notes":  "",
-    "exe":  {
-                "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.09.03/AVD-Dashboard.exe",
-                "sha256":  "D88856D42698100CE0A1DAAC876B56BE1E0435195A9A6DC6B16895CB62909A23",
-                "size":  63648504
-            }
+  "app": "AVD-Dashboard",
+  "version": "2612.09.04",
+  "fileVersion": "2612.9.4.0",
+  "published": "2026-12-09T16:58:22Z",
+  "notes": "Features\n- Scaling Plans: Duplicate a plan into another subscription\n\nFixes\n- Closing any window opened from the dashboard (plan editor, tools, forms) brings the dashboard back to the front instead of sending it behind other windows",
+  "exe": {
+    "name": "AVD-Dashboard.exe",
+    "url": "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.09.04/AVD-Dashboard.exe",
+    "sha256": "13C4854752E33A4C77467B22D213484C8C442BF7C7A6C9A897A53A4DD0095C2A",
+    "size": 63649120
+  }
 }
