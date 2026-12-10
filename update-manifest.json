@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.10.02",
-    "fileVersion":  "2612.10.2.0",
-    "published":  "2026-12-10T11:05:30Z",
-    "notes":  "Features\n- Azure Files: right-click a share \u003e Resize share (new size in GiB)",
+    "version":  "2612.10.03",
+    "fileVersion":  "2612.10.3.0",
+    "published":  "2026-12-10T11:23:31Z",
+    "notes":  "Features\n- Session History: a Time range drop-down (12 hours to 30 days) on the main list, as in the User Timeline window\n\nFixes\n- Session History: the User Timeline opens on the list\u0027s time range (24 hours) instead of 12 hours, so a user in the list is no longer shown empty",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.02/AVD-Dashboard.exe",
-                "sha256":  "437D2CACC10B7A4951446A4F8A36315134791EAD70078745CF06E38DD7CDB789",
-                "size":  63655256
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.03/AVD-Dashboard.exe",
+                "sha256":  "12AA84604EB2663BC216FE0BB9A95B00E4425A70C26977C1D582D62FC49AB896",
+                "size":  63656344
             }
 }
