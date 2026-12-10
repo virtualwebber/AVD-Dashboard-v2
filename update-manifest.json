@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.10.05",
-    "fileVersion":  "2612.10.5.0",
-    "published":  "2026-12-10T14:25:31Z",
-    "notes":  "Features\n- Monitoring: Export HTML report of the whole page (charts and tables, every subscription shown)",
+    "version":  "2612.10.06",
+    "fileVersion":  "2612.10.6.0",
+    "published":  "2026-12-10T14:30:45Z",
+    "notes":  "Fixes\n- Monitoring HTML report: a Client Types chart with a single client type is drawn as a ring, not a solid disc",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.05/AVD-Dashboard.exe",
-                "sha256":  "12ECA18776FDADEC4D563E1A1C5B96115974956807686F4A1F1DF3986AF4300C",
-                "size":  63684160
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.06/AVD-Dashboard.exe",
+                "sha256":  "B69C92147688B3AD0AAE9FAD59E4FE3919014F922A96A619F303D7031629C59D",
+                "size":  63684120
             }
 }
