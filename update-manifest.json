@@ -1,13 +1,13 @@
 {
-    "app":  "AVD-Dashboard",
-    "version":  "2612.10.06",
-    "fileVersion":  "2612.10.6.0",
-    "published":  "2026-12-10T14:30:45Z",
-    "notes":  "Fixes\n- Monitoring HTML report: a Client Types chart with a single client type is drawn as a ring, not a solid disc",
-    "exe":  {
-                "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.06/AVD-Dashboard.exe",
-                "sha256":  "B69C92147688B3AD0AAE9FAD59E4FE3919014F922A96A619F303D7031629C59D",
-                "size":  63684120
-            }
+  "app": "AVD-Dashboard",
+  "version": "2612.10.07",
+  "fileVersion": "2612.10.7.0",
+  "published": "2026-12-10T16:28:45Z",
+  "notes": "Features\n- New Alerts tab: AVD alert rules and what they fired, with acknowledge / close, rules on / off (one or all), e-mail recipients and a summary card\n- Settings > Alerts: deploy the standard AVD alerts, and set the alerts resource group (also in Config Editor)\n\nFixes\n- Monitoring: picking a host pool hides the subscriptions that don't have it, instead of showing them blank",
+  "exe": {
+    "name": "AVD-Dashboard.exe",
+    "url": "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.07/AVD-Dashboard.exe",
+    "sha256": "C4C9E72C5A9087280643EB0C6CB4B877E3BE2634E0407CFED015C083863DA664",
+    "size": 63745008
+  }
 }
