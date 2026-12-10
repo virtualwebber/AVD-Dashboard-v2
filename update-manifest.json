@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.10.01",
-    "fileVersion":  "2612.10.1.0",
-    "published":  "2026-12-10T07:20:15Z",
-    "notes":  "Features\n- Resource groups for Azure Files, Images, Galleries and Infrastructure: the list applies to every subscription and wildcards work (Settings and Config Editor)\n\nFixes\n- Azure Files and Galleries read several resource groups in one call instead of one call per group",
+    "version":  "2612.10.02",
+    "fileVersion":  "2612.10.2.0",
+    "published":  "2026-12-10T11:05:30Z",
+    "notes":  "Features\n- Azure Files: right-click a share \u003e Resize share (new size in GiB)",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.01/AVD-Dashboard.exe",
-                "sha256":  "FFDD1F997A8357CEDDF6467C9D2DB10600077AF7925A0B3B1F3123063CFCF531",
-                "size":  63653120
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.02/AVD-Dashboard.exe",
+                "sha256":  "437D2CACC10B7A4951446A4F8A36315134791EAD70078745CF06E38DD7CDB789",
+                "size":  63655256
             }
 }
