@@ -1,13 +1,13 @@
 {
   "app": "AVD-Dashboard",
-  "version": "2612.10.07",
-  "fileVersion": "2612.10.7.0",
-  "published": "2026-12-10T16:28:45Z",
-  "notes": "Features\n- New Alerts tab: AVD alert rules and what they fired, with acknowledge / close, rules on / off (one or all), e-mail recipients and a summary card\n- Settings > Alerts: deploy the standard AVD alerts, and set the alerts resource group (also in Config Editor)\n\nFixes\n- Monitoring: picking a host pool hides the subscriptions that don't have it, instead of showing them blank",
+  "version": "2612.10.08",
+  "fileVersion": "2612.10.8.0",
+  "published": "2026-12-10T16:50:17Z",
+  "notes": "Fixes\n- Alerts tab: the mouse wheel scrolls the page when the pointer is over a table\n- Deploy alerts: opens once everything is read, starts with the alerts to create, and only asks for what those need",
   "exe": {
     "name": "AVD-Dashboard.exe",
-    "url": "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.07/AVD-Dashboard.exe",
-    "sha256": "C4C9E72C5A9087280643EB0C6CB4B877E3BE2634E0407CFED015C083863DA664",
-    "size": 63745008
+    "url": "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.08/AVD-Dashboard.exe",
+    "sha256": "E687662B3C9B4477E05AE906400D75772C431A8747D3FD3BF355C74D74E60330",
+    "size": 63747392
   }
 }
