@@ -1,13 +1,13 @@
 {
-  "app": "AVD-Dashboard",
-  "version": "2612.09.04",
-  "fileVersion": "2612.9.4.0",
-  "published": "2026-12-09T16:58:22Z",
-  "notes": "Features\n- Scaling Plans: Duplicate a plan into another subscription\n\nFixes\n- Closing any window opened from the dashboard (plan editor, tools, forms) brings the dashboard back to the front instead of sending it behind other windows",
-  "exe": {
-    "name": "AVD-Dashboard.exe",
-    "url": "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.09.04/AVD-Dashboard.exe",
-    "sha256": "13C4854752E33A4C77467B22D213484C8C442BF7C7A6C9A897A53A4DD0095C2A",
-    "size": 63649120
-  }
+    "app":  "AVD-Dashboard",
+    "version":  "2612.10.01",
+    "fileVersion":  "2612.10.1.0",
+    "published":  "2026-12-10T07:20:15Z",
+    "notes":  "Features\n- Resource groups for Azure Files, Images, Galleries and Infrastructure: the list applies to every subscription and wildcards work (Settings and Config Editor)\n\nFixes\n- Azure Files and Galleries read several resource groups in one call instead of one call per group",
+    "exe":  {
+                "name":  "AVD-Dashboard.exe",
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.01/AVD-Dashboard.exe",
+                "sha256":  "FFDD1F997A8357CEDDF6467C9D2DB10600077AF7925A0B3B1F3123063CFCF531",
+                "size":  63653120
+            }
 }
