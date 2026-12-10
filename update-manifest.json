@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.10.03",
-    "fileVersion":  "2612.10.3.0",
-    "published":  "2026-12-10T11:23:31Z",
-    "notes":  "Features\n- Session History: a Time range drop-down (12 hours to 30 days) on the main list, as in the User Timeline window\n\nFixes\n- Session History: the User Timeline opens on the list\u0027s time range (24 hours) instead of 12 hours, so a user in the list is no longer shown empty",
+    "version":  "2612.10.04",
+    "fileVersion":  "2612.10.4.0",
+    "published":  "2026-12-10T14:06:56Z",
+    "notes":  "Features\n- Monitoring: Top 10 Users (most connections) and a Client Types donut chart, per subscription",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.03/AVD-Dashboard.exe",
-                "sha256":  "12AA84604EB2663BC216FE0BB9A95B00E4425A70C26977C1D582D62FC49AB896",
-                "size":  63656344
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.04/AVD-Dashboard.exe",
+                "sha256":  "4B127974CCCA8BF277E9A6169F4B2A1BC9A931BF1717699835B717754DB7BBCB",
+                "size":  63665768
             }
 }
