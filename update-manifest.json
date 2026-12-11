@@ -1,13 +1,13 @@
 {
     "app":  "AVD-Dashboard",
-    "version":  "2612.11.01",
-    "fileVersion":  "2612.11.1.0",
-    "published":  "2026-12-11T06:01:38Z",
-    "notes":  "Features\n- Alerts: only the rules in the alerts resource groups show (Auto detect finds others); the tab is hidden until either is set\n- Monitoring export: Top 10 Users uses the full width, with Client Types below it",
+    "version":  "2612.11.02",
+    "fileVersion":  "2612.11.2.0",
+    "published":  "2026-12-11T09:41:54Z",
+    "notes":  "Features\n- Create Image: the build region is always replicated to, extra regions can differ per subscription, and the window shows where the image will go\n- Settings and Config Editor: any number of replication regions, picked from a list; the Images settings are grouped\n- Create Image: if a job fails, asks whether to delete the preparation VM and snapshot it left\n\nFixes\n- Create Image: no longer fails at publishing when the replication regions don\u0027t include the build region (West Europe is no longer the default)",
     "exe":  {
                 "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.11.01/AVD-Dashboard.exe",
-                "sha256":  "2556EB5A75CD7E851D996A386DB30EE6FF3299C4E3BCB664EC315A1D1AB7CC1F",
-                "size":  63749440
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.11.02/AVD-Dashboard.exe",
+                "sha256":  "716CD0ADFD5D040517A8D7C8847B7331617F8B042E6A9A315F25A8B335A98E4F",
+                "size":  63759760
             }
 }
