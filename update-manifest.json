@@ -1,13 +1,13 @@
 {
-  "app": "AVD-Dashboard",
-  "version": "2612.10.08",
-  "fileVersion": "2612.10.8.0",
-  "published": "2026-12-10T16:50:17Z",
-  "notes": "Fixes\n- Alerts tab: the mouse wheel scrolls the page when the pointer is over a table\n- Deploy alerts: opens once everything is read, starts with the alerts to create, and only asks for what those need",
-  "exe": {
-    "name": "AVD-Dashboard.exe",
-    "url": "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.10.08/AVD-Dashboard.exe",
-    "sha256": "E687662B3C9B4477E05AE906400D75772C431A8747D3FD3BF355C74D74E60330",
-    "size": 63747392
-  }
+    "app":  "AVD-Dashboard",
+    "version":  "2612.11.01",
+    "fileVersion":  "2612.11.1.0",
+    "published":  "2026-12-11T06:01:38Z",
+    "notes":  "Features\n- Alerts: only the rules in the alerts resource groups show (Auto detect finds others); the tab is hidden until either is set\n- Monitoring export: Top 10 Users uses the full width, with Client Types below it",
+    "exe":  {
+                "name":  "AVD-Dashboard.exe",
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.11.01/AVD-Dashboard.exe",
+                "sha256":  "2556EB5A75CD7E851D996A386DB30EE6FF3299C4E3BCB664EC315A1D1AB7CC1F",
+                "size":  63749440
+            }
 }

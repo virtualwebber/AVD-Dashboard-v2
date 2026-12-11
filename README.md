@@ -1,6 +1,6 @@
-# AVD Live Dashboard 2612.10.08
+# AVD Live Dashboard 2612.11.01
 
-**Release Date** 10 December 2026
+**Release Date** 11 December 2026
 
 ---
 
@@ -85,10 +85,12 @@ Digitally signed using DigiCert.
 
 **Checksums**
 
-SHA256 - E687662B3C9B4477E05AE906400D75772C431A8747D3FD3BF355C74D74E60330
+SHA256 - 2556EB5A75CD7E851D996A386DB30EE6FF3299C4E3BCB664EC315A1D1AB7CC1F
 
 **VirusTotal Result**
 
-This build was not scanned.
+https://www.virustotal.com/gui/file/2556eb5a75cd7e851d996a386db30ee6ff3299c4e3bcb664ec315a1d1ab7cc1f/detection
+
+0 malicious / 0 suspicious of 69 engines
 
 To check a download: `Get-FileHash .\AVD-Dashboard.exe -Algorithm SHA256`
