@@ -1,13 +1,13 @@
 {
-    "app":  "AVD-Dashboard",
-    "version":  "2612.14.01",
-    "fileVersion":  "2612.14.1.0",
-    "published":  "2026-12-14T10:03:49Z",
-    "notes":  "Fixes\n- Applications with spaces in their name can be duplicated and added",
-    "exe":  {
-                "name":  "AVD-Dashboard.exe",
-                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.14.01/AVD-Dashboard.exe",
-                "sha256":  "8C683C1484520A1E624CB53AB72A59F83732D274C84291AE10A208771EF16373",
-                "size":  63764992
-            }
+  "app": "AVD-Dashboard",
+  "version": "2612.14.02",
+  "fileVersion": "2612.14.2.0",
+  "published": "2026-12-14T10:19:37Z",
+  "notes": "Features\n- Workspaces: duplicate an application group under a new name, with its apps and users",
+  "exe": {
+    "name": "AVD-Dashboard.exe",
+    "url": "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.14.02/AVD-Dashboard.exe",
+    "sha256": "FA558C5222F4FEEFE3577CE0864B25980812DE375AEB825087C763D0688B57FF",
+    "size": 63774544
+  }
 }
