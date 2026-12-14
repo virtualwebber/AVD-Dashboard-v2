@@ -1,13 +1,13 @@
 {
-  "app": "AVD-Dashboard",
-  "version": "2612.11.04",
-  "fileVersion": "2612.11.4.0",
-  "published": "2026-12-11T10:38:58Z",
-  "notes": "Fixes\n- Create Image: the options are all on / off switches",
-  "exe": {
-    "name": "AVD-Dashboard.exe",
-    "url": "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.11.04/AVD-Dashboard.exe",
-    "sha256": "7DDCEF26111125CFC75C81927A390A75456ECEA950BB74EF58061C3D80A86048",
-    "size": 63764688
-  }
+    "app":  "AVD-Dashboard",
+    "version":  "2612.14.01",
+    "fileVersion":  "2612.14.1.0",
+    "published":  "2026-12-14T10:03:49Z",
+    "notes":  "Fixes\n- Applications with spaces in their name can be duplicated and added",
+    "exe":  {
+                "name":  "AVD-Dashboard.exe",
+                "url":  "https://github.com/virtualwebber/AVD-Dashboard-v2/releases/download/v2612.14.01/AVD-Dashboard.exe",
+                "sha256":  "8C683C1484520A1E624CB53AB72A59F83732D274C84291AE10A208771EF16373",
+                "size":  63764992
+            }
 }
