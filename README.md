@@ -14,6 +14,24 @@ restart, add hosts, create host pools and so on).
 
 A standalone Windows app for running AVD without a management server, a subscription of its own or a third-party licence. You open it, sign in, and manage.
 
+**What it does**
+
+| Area | Monitor | Manage |
+| --- | --- | --- |
+| **Host pools** | Available, unavailable and drained VMs, sessions, image version, scaling plan, deployment progress, Start VM on Connect history, private endpoints | Create and delete host pools, edit settings and RDP Shortpath, add, update and remove session hosts, session host configuration, install Azure Monitor Agent, configure diagnostics |
+| **Session hosts** | Status, power and health, CPU / memory / disk / input delay heat map, performance history, CPU credits, running costs | Drain mode, start, deallocate, restart, Run Command, RDP, open C$ and Event Viewer, assign or unassign users, delete |
+| **User sessions** | Who is signed in and where, session history, logon (Winlogon) stages, unique users, a user's timeline | Send messages, log off, shadow |
+| **Workspaces and app groups** | Which groups are in which workspace, who has access, published apps, architecture diagram | Create workspaces and app groups, duplicate a group, assign users and groups, add, edit and duplicate apps, rename desktops |
+| **Scaling plans** | Plans, schedules, attached host pools, scaling history | Create and edit plans, turn them on or off per host pool |
+| **Azure Files and FSLogix** | Share usage against quota, profile sizes and what is using the space, locked profiles, FSLogix and event logs | Create storage accounts and shares, resize, domain join and permissions, unlock, delete and clean up profiles |
+| **Images** | Azure Compute Galleries, image versions and replication, image job progress | Create an image from a gold VM (optional Appx removal, WDOT, DelProf2, clear event logs), resume a job, clean up old snapshots and versions |
+| **Infrastructure servers** | Power state, size, IP address and costs of supporting VMs | Start, deallocate, restart, RDP |
+| **Alerts** | Firing and past alerts, alert rules | Deploy the standard AVD alerts, turn rules on or off, set e-mail recipients, acknowledge and close |
+| **Monitoring** | Top users, client types, round trip time by gateway region, KQL queries, HTML export | Create the Log Analytics workspace and AVD Insights data collection rule |
+| **Administration** | Audit log of every change made from the dashboard, check your Azure permissions | Scheduled clean-up tasks, config editor, create the dashboard's custom role and resource groups |
+
+Changes are confirmed before they are made and need the matching Azure permissions.
+
 **Screenshots**
 
 Sample data (Contoso); light and dark themes.
